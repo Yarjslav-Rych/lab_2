@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Резюме — Yaroslav Rychak</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Внутрішній спосіб підключення CSS */
+        .internal-note {
+            color: #5b21b6;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body class="page">
+    <div class="lab-deployment-badge" aria-label="Номер лабораторної роботи">
+        Лабораторна №5 · Варіант 22
+    </div>
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Перемкнути тему">
+        Темна тема
+    </button>
+    <header class="profile-header" id="top">
+        <h1 style="letter-spacing: 0.04em;">Yaroslav Rychak</h1>
+        <p>Студент / Початківець у веброзробці</p>
+        <p>
+            Email: <a href="mailto:Jirychak@gmail.com">Jirychak@gmail.com</a>
+        </p>
+    </header>
+
+    <main id="main-content" class="resume-grid">
+        <section class="card">
+            <h2>Про мене</h2>
+            <p>
+                Цікавлюся створенням вебсайтів та сучасними вебтехнологіями.
+                Швидко навчаюся новому, вмію працювати в команді та прагну розвиватися в ІТ.
+            </p>
+            <p class="internal-note">Цей текст має стиль із внутрішньої таблиці стилів.</p>
+        </section>
+
+        <section class="card">
+            <h2>Досвід та навчальні проєкти</h2>
+            <h3>Навчальний проєкт «Особисте резюме»</h3>
+            <p>2026 — теперішній час</p>
+            <ul class="list">
+                <li>Створив семантичну структуру вебсторінки на HTML5.</li>
+                <li>Налаштував контроль версій проєкту за допомогою Git.</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>Освіта</h2>
+            <h3>Навчальний заклад: НУЛП</h3>
+            <p>Спеціальність: Кібербезпека, 2026 — теперішній час</p>
+        </section>
+
+        <section class="card">
+            <h2>Навички</h2>
+            <ul class="list">
+                <li>HTML5 (семантична розмітка)</li>
+                <li>Git та GitHub</li>
+                <li>Базове розуміння JavaScript</li>
+                <li>Англійська мова — рівень B1</li>
+            </ul>
+        </section>
+
+        <section class="card reviews-card">
+            <h2>Відгуки попередніх роботодавців</h2>
+            <div id="reviews" class="reviews" aria-live="polite">
+                <p class="loading">Завантаження відгуків...</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Yaroslav Rychak</p>
+        <div id="system-info" class="system-info"></div>
+    </footer>
+
+    <div id="contact-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="contact-title" hidden>
+        <div class="modal-content">
+            <button id="contact-close" class="modal-close" type="button" aria-label="Закрити">&times;</button>
+            <h2 id="contact-title">Форма зворотного зв'язку</h2>
+            <form id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                <label for="name">Ім’я</label>
+                <input id="name" name="name" type="text" required>
+
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" required>
+
+                <label for="phone">Номер телефону</label>
+                <input id="phone" name="phone" type="tel" required>
+
+                <label for="message">Повідомлення</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+
+                <button class="submit-button" type="submit">Надіслати</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
