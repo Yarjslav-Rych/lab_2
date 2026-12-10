@@ -62,7 +62,11 @@ React-проєкт знаходиться в папці `lab_5/react` і зби�
 
 ## 4. Оновлення та перевірка
 
-Обидва сайти розгорнуті у production за допомогою Vercel CLI. Репозиторій GitHub ще не підключений до проєктів Vercel, тому автоматичні розгортання після `git push` поки не ввімкнені. Щоб увімкнути їх, потрібно надати Vercel GitHub App доступ до репозиторію та підключити його в налаштуваннях Git кожного Vercel-проєкту. До цього часу статичний сайт можна оновити командою `npx vercel deploy --prod --project yarjslav-rych-lab5-html` із папки `lab_5/html`, а React-сайт — `npx vercel deploy --prod --project yarjslav-rych-lab5-react` із папки `lab_5/react`.
+Репозиторій GitHub `Yarjslav-Rych/lab_2` підключений до обох проєктів Vercel. Для HTML-проєкту встановлено Root Directory `lab_5/html`, для React-проєкту — `lab_5/react`; production-гілка обох проєктів — `main`. Підключення та налаштування перевірено у Vercel.
+
+Після `git push` у `main` Vercel автоматично створює production-розгортання для обох сайтів. Для інших гілок і pull request створюються preview-розгортання. Для React-проєкту запускається `npm run build`, результат публікується з `dist`; статичний сайт віддається без кроку збірки.
+
+Якщо потрібно розгорнути вручну, статичний сайт можна оновити командою `npx vercel deploy --prod --project yarjslav-rych-lab5-html` із папки `lab_5/html`, а React-сайт — `npx vercel deploy --prod --project yarjslav-rych-lab5-react` із папки `lab_5/react`.
 
 [Папка Lab 5 у GitHub](https://github.com/Yarjslav-Rych/lab_2/tree/main/lab_5)
 
