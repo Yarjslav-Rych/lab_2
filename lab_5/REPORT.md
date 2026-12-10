@@ -19,7 +19,7 @@
 
 До репозиторію завантажено вихідний код статичного та React-проєктів.
 
-![Скріншот репозиторію](https://github.com/Yarjslav-Rych/lab_2)
+[Репозиторій GitHub](https://github.com/Yarjslav-Rych/lab_2)
 
 ## 2. Розгортання статичного сайту
 
@@ -34,11 +34,11 @@
 | Build Command | не потрібна |
 | Output Directory | не потрібна |
 
-Опублікований адреса: **Очікує авторизацію та налаштування Vercel. Локальний preview перевірено на порту 4173.**
+Опублікована адреса: [https://yarjslav-rych-lab5-html.vercel.app](https://yarjslav-rych-lab5-html.vercel.app). Відповідь сервера перевірена: HTTP 200.
 
-Скріншот опублікованого статичного сайту:
+Локальний preview статичного сайту:
 
-![Статичний сайт](./static-deployment-preview.png)
+![Статичний сайт — локальний preview](./static-deployment-preview.png)
 
 ## 3. Розгортання React-застосунку
 
@@ -54,17 +54,17 @@ React-проєкт знаходиться в папці `lab_5/react` і зби�
 | Output Directory | `dist` |
 | Install Command | `npm install` |
 
-Опублікована адреса: **Очікує авторизацію та налаштування Vercel. Локальний preview перевірено на порту 4175.**
+Опублікована адреса: [https://yarjslav-rych-lab5-react.vercel.app](https://yarjslav-rych-lab5-react.vercel.app). Відповідь сервера перевірена: HTTP 200.
 
-Скріншот опублікованого React-застосунку:
+Локальний preview React-застосунку:
 
-![React-застосунок](./react-deployment-preview.png)
+![React-застосунок — локальний preview](./react-deployment-preview.png)
 
 ## 4. Оновлення та перевірка
 
-Після коміту в GitHub Vercel отримує webhook, завантажує новий стан репозиторію, запускає команду встановлення та збірки й публікує оновлену версію.
+Обидва сайти розгорнуті у production за допомогою Vercel CLI. Репозиторій GitHub ще не підключений до проєктів Vercel, тому автоматичні розгортання після `git push` поки не ввімкнені. Щоб увімкнути їх, потрібно надати Vercel GitHub App доступ до репозиторію та підключити його в налаштуваннях Git кожного Vercel-проєкту. До цього часу статичний сайт можна оновити командою `npx vercel deploy --prod --project yarjslav-rych-lab5-html` із папки `lab_5/html`, а React-сайт — `npx vercel deploy --prod --project yarjslav-rych-lab5-react` із папки `lab_5/react`.
 
-Посилання на локальний коміт: `https://github.com/Yarjslav-Rych/lab_2/commit/057eeef`
+[Папка Lab 5 у GitHub](https://github.com/Yarjslav-Rych/lab_2/tree/main/lab_5)
 
 ## 5. Питання для самоконтролю
 
